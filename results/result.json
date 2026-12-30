@@ -1,0 +1,17 @@
+{
+ "name": "unsb_stego",
+ "group": "B11",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "not above the reference",
+ "metric": "val mIoU (19 clusters, Hungarian-matched)",
+ "value": 0.0509,
+ "chance": 0.0926,
+ "first10_loss": 0.06059,
+ "last10_loss": 0.02623,
+ "gpu_h": 0.009,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-31 08:17",
+ "notes": "STEGO (Hamilton et al. 2022): frozen backbone, segmentation head (1x1 conv, 64-d) trained with the correspondence-distillation loss on feature correlations - self pairs (b 0.2), kNN pairs (b 0.2, top-7 neighbour frames) and random pairs (b 0.4), weights 1 / 1 / 1; Workshop: ImageNet ResNet-18 replaces DINO ViT, no CRF; 5027 train / 2981 val frames; reference = k-means on the frozen features; 3000 steps; seed 777"
+}
